@@ -1,10 +1,16 @@
 ## Agenda
 
-2 memory snapshots collected within a few minutes interval are needed in order to investigate application memory usage growth.
+You'll spot what was built in between by looking at 2 pictures of a building under construction.
 
-This is similar to looking at 2 pictures of a building being constructed now - you'll spot what was built in between.
+Same story here - 2 memory snapshots collected within a few minutes interval will explain why memory usage climbed.
 
 ## Action plan
+
+We'll launch the sample code that increases RAM consumption every few seconds - the pattern will be observed from Task Manager.
+
+We'll collect a few memory snapshots, and will compare them to find what objects were allocated in between.
+
+### Steps
 
 * Launch the [Console App](https://github.com/mitikov/MemoryAnalysis/files/1851190/Program.cs.txt) [**WITHOUT** Prefer 32 bit](https://www.codeofclimber.ru/2015/make-sure-prefer-32-bit-option-is-turned-off-for-net-4-5-executables/) - it will start allocating large blocks of RAM every few seconds:
 
