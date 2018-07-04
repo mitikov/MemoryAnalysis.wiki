@@ -58,7 +58,7 @@ In my case thread #0 is the one executing the program. Let's switch to the threa
 
 I've input the 'Cat dogdsfdsf' text and it is visible in the thread stack.
 
-* Check how an object instance looks like - click on `JustAttachToMe.Program+HowILook` type:
+Check how an object instance looks like - click on `JustAttachToMe.Program+HowILook` type in memory & open used source code with class definition ([Program.cs](https://github.com/mitikov/KeepSitecoreSimple/files/1850346/Program.cs.txt)):
 
 ![typedef_vs_in_memory](https://user-images.githubusercontent.com/14172414/37946850-40d9c0fe-31ba-11e8-8075-769414bddab9.png)
 
